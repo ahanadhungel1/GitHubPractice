@@ -1,0 +1,45 @@
+/* Basic CSS file for Sprout & Grow website */
+
+body, html {
+    margin: 10%;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+header, footer {
+        
+    background-color: #083b0c;
+    color: #f6f1e2;
+    text-align: center;
+    padding: 10px;
+     
+}
+.socialmedia {
+width: 50px;
+height: auto;
+}
+.sprout{
+    width: 85%;
+    max-width:350px;
+    height: auto;
+   
+}
+img{
+    width: 95%;
+    height: auto;
+}
+
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+.list{
+  justify-content: flex-start;
+}
+a {
+  color: white;
+  font-weight: bold;
+}
+
+/* Add specific styles for navigation, main content, images, etc. */
